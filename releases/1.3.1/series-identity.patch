@@ -1,0 +1,63 @@
+--- a/plugin.video.xstreamship/resources/lib/ship_engine.py
++++ b/plugin.video.xstreamship/resources/lib/ship_engine.py
+@@ -172,11 +172,19 @@
+     providers = SERIES_PROVIDERS if request.get('media_type') == 'episode' else MOVIE_PROVIDERS
+     names = [name for name in providers if config.getSetting('plugin_' + name, 'true') != 'false']
+     from resources.lib import updated_providers
+-    updated_names = updated_providers.provider_names(request)
++    # Episode safety: newer third-party adapters return playable hoster URLs but
++    # do not supply independently verifiable show / season / episode provenance.
++    # Their stream probe only proves that a video exists, NOT that it is the
++    # requested episode. Until those adapters provide identity evidence, use
++    # our stricter, hierarchical series search, which matches the show and
++    # traverses the explicitly numbered season and episode before resolving.
++    # Movies retain the updated provider adapters unchanged.
+     search_function = search_provider
+-    if updated_names is not None:
+-        names = updated_names
+-        search_function = updated_providers.search
++    if request.get('media_type') != 'episode':
++        updated_names = updated_providers.provider_names(request)
++        if updated_names is not None:
++            names = updated_names
++            search_function = updated_providers.search
+     # Historical ordering affects only scheduling, never the set of providers searched.
+     memory_enabled = config.getSetting('ship.provider_memory', 'true') != 'false'
+     if memory_enabled:
+--- a/plugin.video.xstreamship/resources/lib/ship_matching.py
++++ b/plugin.video.xstreamship/resources/lib/ship_matching.py
+@@ -29,11 +29,21 @@
+         return 'Serie statt Film'
+     candidate_id = str(data.get('tmdbID') or '')
+     wanted_id = str(request.get('tmdb_id') or '')
+-    if candidate_id and wanted_id:
+-        return '' if candidate_id == wanted_id else 'Andere TMDB-ID'
+     candidate_imdb, wanted_imdb = str(data.get('imdbID') or ''), str(request.get('imdb_id') or '')
+-    if candidate_imdb and wanted_imdb:
+-        return '' if candidate_imdb == wanted_imdb else 'Andere IMDb-ID'
++    # Existing movie behaviour is unchanged: a matching external ID can
++    # establish film identity even when the displayed title is different.
++    if not series:
++        if candidate_id and wanted_id:
++            return '' if candidate_id == wanted_id else 'Andere TMDB-ID'
++        if candidate_imdb and wanted_imdb:
++            return '' if candidate_imdb == wanted_imdb else 'Andere IMDb-ID'
++    else:
++        # A series external ID is not enough to identify a particular episode.
++        # Reject any conflicting IDs and require a matching show title below.
++        if candidate_id and wanted_id and candidate_id != wanted_id:
++            return 'Andere TMDB-ID'
++        if candidate_imdb and wanted_imdb and candidate_imdb != wanted_imdb:
++            return 'Andere IMDb-ID'
+     titles = {normalize(request.get('title')), normalize(request.get('originaltitle'))} - {''}
+     candidate_title = str(data.get('sTitle') or '')
+     if series:
+--- a/plugin.video.xstreamship/addon.xml
++++ b/plugin.video.xstreamship/addon.xml
+@@ -1,5 +1,5 @@
+ <?xml version='1.0' encoding='utf-8'?>
+-<addon id="plugin.video.xstreamship" name="StreamSelect" version="1.3.0" provider-name="André / Contributors">
++<addon id="plugin.video.xstreamship" name="StreamSelect" version="1.3.1" provider-name="André / Contributors">
+   <requires>
+     <import addon="xbmc.addon" version="21.0.0" />
+     <import addon="xbmc.python" version="3.0.0" />
