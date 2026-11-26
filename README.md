@@ -1,6 +1,6 @@
 # StreamSelect für Kodi 21 Omega
 
-StreamSelect Installer 1.3.1 mit dem Skin StreamSelect 1.0.1.
+StreamSelect Installer 1.3.2 mit dem Skin StreamSelect 1.0.1.
 
 1. Falls das Repository noch fehlt, [StreamSelect Repository 1.0.2 herunterladen](https://raw.githubusercontent.com/pawo81/streamselect-kodi/main/repository.streamselect-1.0.2.zip) und in Kodi unter **Add-ons → Aus ZIP-Datei installieren** öffnen.
 2. Unter **Aus Repository installieren → StreamSelect Repository → Programm-Add-ons** den **StreamSelect Installer** installieren oder aktualisieren.
