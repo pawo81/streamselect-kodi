@@ -1,0 +1,32 @@
+name: Build StreamSelect 1.3.6
+on:
+  push:
+    branches:
+      - release/1.3.6
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Build and verify release on isolated publication branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp tools/build_136.py "$RUNNER_TEMP/build_136.py"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "a05ef128d91ef09ef708312494dc17b744fc57a7"
+          git switch -c publish/1.3.6 origin/main
+          python "$RUNNER_TEMP/build_136.py" skin
+          git add script.streamselect.home/addon.xml script.streamselect.home/script.streamselect.home-0.2.9.zip skin.streamselect/addon.xml skin.streamselect/skin.streamselect-1.0.2.zip
+          git commit -m "StreamSelect: separate TMDb/Trakt watchlist from Kodi favourites"
+          skin_commit="$(git rev-parse HEAD)"
+          python "$RUNNER_TEMP/build_136.py" installer "$skin_commit"
+          git add addons.xml addons.xml.sha256 script.streamselect.installer/addon.xml script.streamselect.installer/script.streamselect.installer-1.3.6.zip
+          git commit -m "StreamSelect 1.3.6: repository repair and original-first fallback"
+          git push origin HEAD:refs/heads/publish/1.3.6
