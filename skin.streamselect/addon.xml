@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="skin.streamselect" version="1.0.2" name="StreamSelect" provider-name="StreamSelect">
+  <requires>
+    <import addon="xbmc.gui" version="5.17.0" />
+    <import addon="script.streamselect.home" version="0.2.9" />
+  </requires>
+  <extension point="xbmc.gui.skin">
+    <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+    <res width="2560" height="1080" aspect="21:9" default="false" folder="xml-wide" />
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Eigenständige StreamSelect-Oberfläche für Kodi 21</summary>
+    <description lang="de_DE">Startseite mit Filmen, Serien, Suche, Video-Add-ons und PIN-Bereich.</description>
+    <platform>all</platform>
+  </extension>
+</addon>

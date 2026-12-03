@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="script.streamselect.home" name="StreamSelect Home Launcher" version="0.2.9" provider-name="StreamSelect Home">
+  <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+  <extension point="xbmc.python.script" library="actions.py"><provides>executable</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Aktionen für die StreamSelect-Oberfläche</summary>
+    <description lang="de_DE">Aktionen für die StreamSelect-Oberfläche</description>
+    <summary lang="en_GB">Search, library and shortcuts for StreamSelect Home</summary>
+    <description lang="en_GB">Search, library and shortcuts for StreamSelect Home</description>
+    <platform>all</platform><license>MIT</license>
+  </extension>
+</addon>
