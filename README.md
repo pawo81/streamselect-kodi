@@ -2,9 +2,9 @@
 
 **Eine zentrale Oberfläche für Filme, Serien und die eigene Kodi-Mediathek.**
 
-![StreamSelect – schematische Funktionsvorschau](assets/streamselect-preview.svg)
+![StreamSelect – Startseite des Skins 1.0.2](assets/streamselect-preview.svg)
 
-*Illustration der Funktionen des eigenständigen StreamSelect-Skins, kein Original-Screenshot.*
+*Layoutvorschau auf Basis der originalen Skin-Dateien (Version 1.0.2), mit Original-Logo, Menü, Farben und Abmessungen. Die dynamischen Film- und Seriencover sind Platzhalter; kein Live-Screenshot aus Kodi.*
 
 [Repository herunterladen](https://raw.githubusercontent.com/pawo81/streamselect-kodi/main/repository.streamselect-1.0.2.zip) · [Installation](#installation) · [Versionsübersicht](#aktuelle-versionen) · [Probleme melden](https://github.com/pawo81/streamselect-kodi/issues)
 
