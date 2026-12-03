@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="script.streamselect.installer" name="StreamSelect Installer" version="1.3.5" provider-name="StreamSelect">
+<addon id="script.streamselect.installer" name="StreamSelect Installer" version="1.3.6" provider-name="StreamSelect">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
