@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="script.streamselect.installer" name="StreamSelect Installer" version="1.3.6" provider-name="StreamSelect">
+  <addon id="script.streamselect.installer" name="StreamSelect Installer" version="1.3.9" provider-name="StreamSelect">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
     <extension point="xbmc.python.script" library="default.py">
       <provides>executable</provides>
     </extension>
+    <extension point="xbmc.service" library="service.py" start="startup" />
     <extension point="xbmc.addon.metadata">
       <summary lang="de_DE">StreamSelect installieren und einrichten</summary>
       <description lang="de_DE">Installiert StreamSelect mit eigenständiger Oberfläche und Zusatz-Video-Add-on-Menü, TMDB Helper und Python-Abhaengigkeiten. Richtet den Standardplayer fuer Filme und Serien ein. Fuer Kodi 21 oder neuer.</description>
@@ -20,7 +21,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.streamselect.home" name="StreamSelect Home Launcher" version="0.2.9" provider-name="StreamSelect Home">
+  <addon id="script.streamselect.home" name="StreamSelect Home Launcher" version="0.2.10" provider-name="StreamSelect Home">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -110,7 +111,7 @@
       <path>repository.streamselect-1.0.2.zip</path>
     </extension>
   </addon>
-  <addon id="skin.streamselect" version="1.0.2" name="StreamSelect" provider-name="StreamSelect">
+  <addon id="skin.streamselect" version="1.0.3" name="StreamSelect" provider-name="StreamSelect">
     <requires>
       <import addon="xbmc.gui" version="5.17.0" />
       <import addon="script.streamselect.home" version="0.2.9" />

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="skin.streamselect" version="1.0.2" name="StreamSelect" provider-name="StreamSelect">
+<addon id="skin.streamselect" version="1.0.3" name="StreamSelect" provider-name="StreamSelect">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
     <import addon="script.streamselect.home" version="0.2.9" />

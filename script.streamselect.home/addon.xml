@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="script.streamselect.home" name="StreamSelect Home Launcher" version="0.2.9" provider-name="StreamSelect Home">
+<addon id="script.streamselect.home" name="StreamSelect Home Launcher" version="0.2.10" provider-name="StreamSelect Home">
   <requires><import addon="xbmc.python" version="3.0.0" /></requires>
   <extension point="xbmc.python.script" library="actions.py"><provides>executable</provides></extension>
   <extension point="xbmc.addon.metadata">

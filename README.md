@@ -22,23 +22,26 @@ StreamSelect enthält keine Filme oder Serien. Verwende ausschließlich Inhalte 
 
 ## Aktuelle Versionen
 
-Stand: 3. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
+Stand vom 11. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
 
 | Komponente | Version |
 | --- | --- |
-| StreamSelect Installer | **1.3.6** |
-| StreamSelect Skin | **1.0.2** |
-| Home Launcher | **0.2.9** |
+| StreamSelect Installer | **1.3.9** |
+| StreamSelect Skin | **1.0.3** |
+| Home Launcher | **0.2.10** |
 | StreamSelect Repository | **1.0.2** |
 | Kodi | **21 Omega oder neuer** (laut Add-on-Metadaten) |
 
 ### Änderungen im aktuellen Stand
 
-- Installer 1.3.6: Reparaturen bei der Repository-Einrichtung und Priorisierung der Original-Repositories mit Fallback.
-- Skin 1.0.2 und Home Launcher 0.2.9: aktualisierte Oberfläche und getrennte Behandlung von Kodi-Favoriten und TMDb-/Trakt-Merkliste.
-- Seit Installer 1.3.4: überarbeiteter Skin-Wechsel und Aktualisierung der eigenständigen Oberfläche.
+- Das Hauptmenü enthält sieben Einträge. Einrichtung, Diagnose und Wartung stehen unter **Werkzeuge und Hilfe**.
+- Der Skin zeigt Anleitung und Suchberichte wieder an. Die Windows-Browserfunktion erscheint nur unter Windows.
+- Die Hostersuche protokolliert einzelne Verbindungsfehler wie Errno 23 ohne störende Dialoge.
+- Der Installer enthält Skin und Home-Launcher und passt die Sprache von TMDb Helper an Kodi an.
 
-Die Angaben beschreiben den veröffentlichten Stand; sie sind keine Zusicherung, dass jede Kombination aus Gerät, Kodi-Version und Einstellungen getestet wurde.
+Der Installer prüft im Kodi-Hauptmenü ohne laufende Wiedergabe stündlich, ob neuere mitgelieferte Versionen bereits installierter StreamSelect-Komponenten vorliegen. Diese Funktion lässt sich im Installer abschalten. Für den aktiven Skin den Installer öffnen, **StreamSelect installieren / aktualisieren** wählen und Kodi vollständig neu starten.
+
+Die Menünavigation wurde mit Kodi 21.3 unter Windows geprüft. Tests auf Fire TV und Android stehen aus.
 
 ## Installation
 
@@ -46,7 +49,7 @@ Die Angaben beschreiben den veröffentlichten Stand; sie sind keine Zusicherung,
 2. In Kodi unter **Einstellungen → System → Add-ons** bei Bedarf die Installation aus unbekannten Quellen erlauben. Installiere nur vertrauenswürdige Pakete.
 3. **Add-ons → Aus ZIP-Datei installieren** öffnen und das heruntergeladene Repository auswählen.
 4. Über **Aus Repository installieren → StreamSelect Repository → Programm-Add-ons** den **StreamSelect Installer** installieren.
-5. Den Installer öffnen und **StreamSelect Home installieren / aktualisieren** ausführen. Beim erforderlichen Skin-Wechsel kann Kodi eine Bestätigung verlangen. Falls ein Update nicht funktioniert, vorübergehend zu **Estuary** wechseln und den Vorgang wiederholen.
+5. Den Installer öffnen und **StreamSelect installieren / aktualisieren** ausführen. Beim erforderlichen Skin-Wechsel kann Kodi eine Bestätigung verlangen. Falls ein Update nicht funktioniert, vorübergehend zu **Estuary** wechseln und den Vorgang wiederholen.
 6. Kodi bei Bedarf neu starten und unter **Einstellungen → Benutzeroberfläche → Skin** den eigenständigen Skin **StreamSelect** auswählen.
 
 ### Sprache und Serienzuordnung
