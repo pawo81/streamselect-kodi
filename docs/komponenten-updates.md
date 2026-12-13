@@ -18,3 +18,11 @@ StreamSelect wird schrittweise in unabhängig aktualisierbare Kodi-Komponenten a
 3. Vor der Freigabe mit einer bestehenden Installation prüfen: Nur die betroffene Komponente wird aktualisiert; Einstellungen und Nutzerdaten bleiben erhalten; die unterstützten Nachbarkomponenten funktionieren weiter. Abhängigkeiten und nötige Mindestversionen dokumentieren, alte Pakete für eine mögliche Rückkehr behalten.
 
 **Abnahmekriterium:** Ein Nutzer kann eine einzelne Korrektur über Kodis Add-on-Updates installieren, ohne den StreamSelect-Installer erneut zu starten. Das ist das Ziel für den Umbau, keine Aussage darüber, dass alle Komponenten heute schon so ausgeliefert werden.
+
+## Geplant: Watched & Resume (Gesehen und Weiterschauen)
+
+- Den vorhandenen Bereich **Weiterschauen** weiterentwickeln: Bei Abbruch oder Pause die letzte Position speichern und beim erneuten Öffnen **Fortsetzen** oder **Von vorn starten** anbieten.
+- Abgeschlossene Filme und Folgen als **Gesehen** anzeigen. Den Status auch manuell setzen und zurücknehmen können. Abgeschlossene Titel gehören nicht mehr in „Weiterschauen“.
+- Fortschritt an den Inhalt binden, nicht an den Anbieterlink: bei Filmen an die stabile Medien-ID, bei Serien zusätzlich an Staffel und Folge. Gleiche Titel, andere Sprachen oder ein Quellenwechsel dürfen nicht dazu führen, dass die falsche Folge fortgesetzt wird.
+- Zuerst lokal je Kodi-Profil umsetzen und vorhandene Positionen erhalten. Geräteübergreifende Synchronisierung ist ein separater Schritt. Merkliste und Trakt-Anbindung bleiben unverändert.
+- Abnahmetest: Eine Folge stoppen, Kodi neu starten, an derselben Stelle fortsetzen, zu Ende schauen und prüfen, dass sie als gesehen markiert ist. Die Nachbarfolge darf dabei unverändert bleiben. Die Änderung soll als Update der betroffenen Komponente ohne erneuten Installer-Lauf ankommen.
