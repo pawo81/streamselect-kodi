@@ -67,6 +67,8 @@ Weitere Video-Add-ons können über das entsprechende Installationsmenü verwalt
 
 ## Aktualisierungen
 
+Das langfristige Ziel sind [einzeln aktualisierbare Komponenten](docs/komponenten-updates.md), damit für normale Updates kein erneuter Installer-Lauf nötig ist.
+
 Wenn automatische Aktualisierungen in Kodi aktiviert sind, werden aus dem Repository installierte Add-ons beim nächsten Update-Check aktualisiert. Alternativ lässt sich **Nach Aktualisierungen suchen** manuell ausführen.
 
 Nach einer früheren manuellen ZIP-Installation bei Bedarf in den Add-on-Informationen unter **Versionen** die Version aus dem **StreamSelect Repository** auswählen.
