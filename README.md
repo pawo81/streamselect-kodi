@@ -27,12 +27,15 @@ Stand vom 11. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
 | Komponente | Version |
 | --- | --- |
 | StreamSelect Installer | **1.3.9** |
-| StreamSelect Skin | **1.0.3** |
+| StreamSelect Skin | **1.0.4** |
 | Home Launcher | **0.2.10** |
 | StreamSelect Repository | **1.0.2** |
 | Kodi | **21 Omega oder neuer** (laut Add-on-Metadaten) |
 
 ### Änderungen im aktuellen Stand
+
+- Skin 1.0.4 ergänzt Dienste, TV und Radio, Profile, Dateimanager, Systeminformationen und Ereignisprotokoll. Die Menüs und der Diagnosebericht wurden mit Kodi 21.3 unter Windows geprüft.
+- Skin 1.0.4 wird separat über das StreamSelect Repository angeboten. Installer 1.3.9 enthält weiterhin Skin 1.0.3.
 
 - Das Hauptmenü enthält sieben Einträge. Einrichtung, Diagnose und Wartung stehen unter **Werkzeuge und Hilfe**.
 - Der Skin zeigt Anleitung und Suchberichte wieder an. Die Windows-Browserfunktion erscheint nur unter Windows.
