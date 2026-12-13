@@ -21,6 +21,10 @@ StreamSelect wird schrittweise in unabhängig aktualisierbare Kodi-Komponenten a
 
 ## Geplant: Watched & Resume (Gesehen und Weiterschauen)
 
+**Entscheidung:** Wir erweitern die eingebaute StreamSelect-Funktion. „Watched, Resume & Next“ wird weder eingebunden noch als Abhängigkeit installiert.
+
+**Vorhandene Basis:** Das Video-Add-on speichert lokale Wiedergabepositionen bereits nach TMDb-/IMDb-ID sowie Staffel und Folge, nicht nach der Stream-Adresse. Diese Zuordnung und vorhandene Positionen bleiben erhalten. Als erster Schritt kommt ein eigener **Gesehen-Status** hinzu, getrennt von der gespeicherten Position. Danach prüfen wir, dass abgeschlossene Folgen zuverlässig aus „Weiterschauen“ verschwinden und benachbarte Folgen nicht verändert werden.
+
 - Den vorhandenen Bereich **Weiterschauen** weiterentwickeln: Bei Abbruch oder Pause die letzte Position speichern und beim erneuten Öffnen **Fortsetzen** oder **Von vorn starten** anbieten.
 - Abgeschlossene Filme und Folgen als **Gesehen** anzeigen. Den Status auch manuell setzen und zurücknehmen können. Abgeschlossene Titel gehören nicht mehr in „Weiterschauen“.
 - Fortschritt an den Inhalt binden, nicht an den Anbieterlink: bei Filmen an die stabile Medien-ID, bei Serien zusätzlich an Staffel und Folge. Gleiche Titel, andere Sprachen oder ein Quellenwechsel dürfen nicht dazu führen, dass die falsche Folge fortgesetzt wird.
