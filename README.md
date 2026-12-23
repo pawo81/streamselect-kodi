@@ -22,17 +22,19 @@ StreamSelect enthält keine Filme oder Serien. Verwende ausschließlich Inhalte 
 
 ## Aktuelle Versionen
 
-Stand vom 11. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
+Stand vom 23. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
 
 | Komponente | Version |
 | --- | --- |
 | StreamSelect Installer | **1.3.10** |
-| StreamSelect Skin | **1.0.4** |
+| StreamSelect Skin | **1.0.5** |
 | Home Launcher | **0.2.10** |
 | StreamSelect Repository | **1.0.2** |
 | Kodi | **21 Omega oder neuer** (laut Add-on-Metadaten) |
 
 ### Änderungen im aktuellen Stand
+
+- Skin 1.0.5 öffnet beim Anwählen einer TMDb-Serie in der Startübersicht explizit den aktuellen, von TMDb Helper gelieferten Ordner, statt den zuletzt geöffneten Videoordner wiederzuverwenden. Der TMDb Helper bleibt unverändert. Getestet mit Kodi 21.3 unter Windows und TMDb Helper 6.22.9 (Tulsa King, Staffeln und Folgen, Wechsel zu einer weiteren Serie). Der auf der Shield beobachtete Hintergrunddienstfehler ist mit diesem Skin-Update noch nicht auf dem Gerät nachgetestet.
 
 - Installer 1.3.10 richtet das ResolveURL-Repository des Entwicklers beim Installieren oder Aktualisieren ein und bringt ResolveURL mindestens auf 5.1.215. Neuere installierte Versionen bleiben erhalten. Kodis Update-Einstellungen bleiben unverändert.
 
