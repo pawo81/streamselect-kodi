@@ -22,17 +22,19 @@ StreamSelect enthält keine Filme oder Serien. Verwende ausschließlich Inhalte 
 
 ## Aktuelle Versionen
 
-Stand vom 11. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
+Stand vom 23. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
 
 | Komponente | Version |
 | --- | --- |
-| StreamSelect Installer | **1.3.10** |
+| StreamSelect Installer | **1.3.11** |
 | StreamSelect Skin | **1.0.4** |
 | Home Launcher | **0.2.10** |
 | StreamSelect Repository | **1.0.2** |
 | Kodi | **21 Omega oder neuer** (laut Add-on-Metadaten) |
 
 ### Änderungen im aktuellen Stand
+
+- Installer 1.3.11: TMDb-Kompatibilitätsbasis 6.17.9. Die auf einer NVIDIA Shield mit TMDb Helper 6.22.9 nicht ladende Staffelübersicht von Tulsa King ließ sich mit 6.17.9 wieder öffnen. Vollständige neuere TMDb-Installationen werden nicht automatisch herabgestuft. Bei demselben Fehler gibt es im Installer die Funktion **TMDb: Serienübersicht reparieren (Kompatibilitätsversion)** mit dem unveränderten, geprüften Original-ZIP und einer Anleitung zur nativen Kodi-Installation. Kodis globale Update-Einstellungen sowie Nutzerprofile bleiben unangetastet. Dies ist ein Kompatibilitätsweg, kein Patch des TMDb-Hintergrunddienstes; nach einem bestätigten Upstream-Fix kann TMDb Helper wieder regulär aktualisiert werden.
 
 - Installer 1.3.10 richtet das ResolveURL-Repository des Entwicklers beim Installieren oder Aktualisieren ein und bringt ResolveURL mindestens auf 5.1.215. Neuere installierte Versionen bleiben erhalten. Kodis Update-Einstellungen bleiben unverändert.
 
