@@ -26,13 +26,15 @@ Stand vom 26. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
 
 | Komponente | Version |
 | --- | --- |
-| StreamSelect Installer | **1.3.12** |
+| StreamSelect Installer | **1.3.13** |
 | StreamSelect Skin | **1.0.4** |
-| Home Launcher | **0.2.10** |
+| Home Launcher | **0.2.12** |
 | StreamSelect Repository | **1.0.2** |
 | Kodi | **21 Omega oder neuer** (laut Add-on-Metadaten) |
 
 ### Änderungen im aktuellen Stand
+
+- Home Launcher 0.2.12 öffnet die Kodi-Favoriten direkt über die Merkliste (keine Auswahl von TMDb- oder Trakt-Listen). Installer 1.3.13 enthält diese Launcher-Version auch für Neuinstallationen und fügt keine zusätzlichen Werkzeug-Verknüpfungen mehr zu den persönlichen Favoriten hinzu. Bestehende Favoriten bleiben erhalten.
 
 - Installer 1.3.12 installiert und aktiviert das originale jurialmunkey-Repository (3.8) für TMDb Helper. Die bisherige Offline-Basis 6.20.7 bleibt erhalten. Bei einem bestehenden TMDb Helper unter **Add-ons → TMDb Helper → Versionen** die Version aus dem **jurialmunkey Alpha Repository** auswählen, um den Entwickler-Updatekanal zu verwenden. Kodis globale Update-Einstellungen bleiben unverändert.
 
