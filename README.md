@@ -22,17 +22,19 @@ StreamSelect enthält keine Filme oder Serien. Verwende ausschließlich Inhalte 
 
 ## Aktuelle Versionen
 
-Stand vom 11. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
+Stand vom 26. Dezember 2026. Versionen laut [Repository-Index](addons.xml).
 
 | Komponente | Version |
 | --- | --- |
-| StreamSelect Installer | **1.3.10** |
+| StreamSelect Installer | **1.3.12** |
 | StreamSelect Skin | **1.0.4** |
 | Home Launcher | **0.2.10** |
 | StreamSelect Repository | **1.0.2** |
 | Kodi | **21 Omega oder neuer** (laut Add-on-Metadaten) |
 
 ### Änderungen im aktuellen Stand
+
+- Installer 1.3.12 installiert und aktiviert das originale jurialmunkey-Repository (3.8) für TMDb Helper. Die bisherige Offline-Basis 6.20.7 bleibt erhalten. Bei einem bestehenden TMDb Helper unter **Add-ons → TMDb Helper → Versionen** die Version aus dem **jurialmunkey Alpha Repository** auswählen, um den Entwickler-Updatekanal zu verwenden. Kodis globale Update-Einstellungen bleiben unverändert.
 
 - Installer 1.3.10 richtet das ResolveURL-Repository des Entwicklers beim Installieren oder Aktualisieren ein und bringt ResolveURL mindestens auf 5.1.215. Neuere installierte Versionen bleiben erhalten. Kodis Update-Einstellungen bleiben unverändert.
 
